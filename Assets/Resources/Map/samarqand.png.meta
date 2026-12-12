@@ -1,0 +1,1159 @@
+fileFormatVersion: 2
+guid: 08254cfb2c9a7014ba606da520a6cbd7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2358932940156473811
+    second: samarqand_0
+  - first:
+      213: 2044680046848756923
+    second: samarqand_1
+  - first:
+      213: -2929207633778633789
+    second: samarqand_2
+  - first:
+      213: -4879555560021368790
+    second: samarqand_3
+  - first:
+      213: -3087666531486924002
+    second: samarqand_4
+  - first:
+      213: 7227960146927325844
+    second: samarqand_5
+  - first:
+      213: -1031072316751691787
+    second: samarqand_6
+  - first:
+      213: -3278953490081501324
+    second: samarqand_7
+  - first:
+      213: -4013630803410775056
+    second: samarqand_8
+  - first:
+      213: 8007723298992069918
+    second: samarqand_9
+  - first:
+      213: -820152312932402551
+    second: samarqand_10
+  - first:
+      213: -8678128123377053334
+    second: samarqand_11
+  - first:
+      213: 4025304822839600014
+    second: samarqand_12
+  - first:
+      213: -8314980671827063096
+    second: samarqand_13
+  - first:
+      213: 4924866912919570743
+    second: samarqand_14
+  - first:
+      213: 8515786374039163895
+    second: samarqand_15
+  - first:
+      213: -5345759411647702346
+    second: samarqand_16
+  - first:
+      213: 2781990628989337037
+    second: samarqand_17
+  - first:
+      213: 6944579855973199123
+    second: samarqand_18
+  - first:
+      213: 2701034330892468393
+    second: samarqand_19
+  - first:
+      213: -2123198479296325013
+    second: samarqand_20
+  - first:
+      213: 4088682543503704655
+    second: samarqand_21
+  - first:
+      213: -2502053420093276099
+    second: samarqand_22
+  - first:
+      213: -1069699264133626139
+    second: samarqand_23
+  - first:
+      213: -4126108630689046636
+    second: samarqand_24
+  - first:
+      213: 8969762601290368978
+    second: samarqand_25
+  - first:
+      213: 8791904529651554183
+    second: samarqand_26
+  - first:
+      213: 2192476264536527971
+    second: samarqand_27
+  - first:
+      213: -2457884341092255201
+    second: samarqand_28
+  - first:
+      213: -7412033687899478238
+    second: samarqand_29
+  - first:
+      213: 6401343557905865695
+    second: samarqand_30
+  - first:
+      213: -4225354907016946783
+    second: samarqand_31
+  - first:
+      213: -8701470195404335005
+    second: samarqand_32
+  - first:
+      213: -7073684667013677762
+    second: samarqand_33
+  - first:
+      213: -3365778744157192755
+    second: samarqand_34
+  - first:
+      213: -6923998702160363144
+    second: samarqand_35
+  - first:
+      213: -7200211866362982801
+    second: samarqand_36
+  - first:
+      213: 3367255778098249123
+    second: samarqand_37
+  - first:
+      213: 1891869256156350581
+    second: samarqand_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: samarqand_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e61053df2634fd0800000000000000
+      internalID: -2358932940156473811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_1
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1239
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbccfbf5ba9206c10800000000000000
+      internalID: 2044680046848756923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_2
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1227
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3134b3d2d5957d0800000000000000
+      internalID: -2929207633778633789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_3
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1219
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20e4273216584cb0800000000000000
+      internalID: -4879555560021368790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_4
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1191
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e130cd516a76625d0800000000000000
+      internalID: -3087666531486924002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_5
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1202
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4929840557fde4460800000000000000
+      internalID: 7227960146927325844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_6
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1173
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffb646d035e0b1f0800000000000000
+      internalID: -1031072316751691787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_7
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1158
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f2aa46c21de72d0800000000000000
+      internalID: -3278953490081501324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_8
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1096
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f39227ac08bc48c0800000000000000
+      internalID: -4013630803410775056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_9
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1094
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d9a08e9e5212f60800000000000000
+      internalID: 8007723298992069918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_10
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1106
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98af2f511db3e94f0800000000000000
+      internalID: -820152312932402551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_11
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1082
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6198c25378119780800000000000000
+      internalID: -8678128123377053334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_12
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1092
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83650ec861ccd730800000000000000
+      internalID: 4025304822839600014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_13
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1074
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce428532214b9c80800000000000000
+      internalID: -8314980671827063096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_14
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1076
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73945ae3d54a85440800000000000000
+      internalID: 4924866912919570743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_15
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1076
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f357bfa6962e2670800000000000000
+      internalID: 8515786374039163895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_16
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1080
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba990e532c00d5b0800000000000000
+      internalID: -5345759411647702346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_17
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 192
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcdff59ccbd9b9620800000000000000
+      internalID: 2781990628989337037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_18
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 164
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dad95c59a106060800000000000000
+      internalID: 6944579855973199123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_19
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 146
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a00bfac9600c7520800000000000000
+      internalID: 2701034330892468393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_20
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 161
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a94e57b32e882e0800000000000000
+      internalID: -2123198479296325013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_21
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 168
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4201ec4c1bedb830800000000000000
+      internalID: 4088682543503704655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_22
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 166
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d300a4ebbabe64dd0800000000000000
+      internalID: -2502053420093276099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_23
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e681d0df2aa721f0800000000000000
+      internalID: -1069699264133626139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_24
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 162
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f1b1bbf0e1db6c0800000000000000
+      internalID: -4126108630689046636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_25
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 160
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d70f71ef8ffa7c70800000000000000
+      internalID: 8969762601290368978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_26
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 134
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7875705969e130a70800000000000000
+      internalID: 8791904529651554183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_27
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 132
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364dc2edb8d3d6e10800000000000000
+      internalID: 2192476264536527971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_28
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 105
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a7336d637d3edd0800000000000000
+      internalID: -2457884341092255201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_29
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 119
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227e589a1aa232990800000000000000
+      internalID: -7412033687899478238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_30
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 113
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbd636dc0426d850800000000000000
+      internalID: 6401343557905865695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_31
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 98
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab1d4559168c55c0800000000000000
+      internalID: -4225354907016946783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_32
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 81
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368964ba5fa2e3780800000000000000
+      internalID: -8701470195404335005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_33
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3db589f54935dd90800000000000000
+      internalID: -7073684667013677762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_34
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 86
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd33f9901a5a41d0800000000000000
+      internalID: -3365778744157192755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_35
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 67
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87147748dd309ef90800000000000000
+      internalID: -6923998702160363144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_36
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 79
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ec1e5b475b31c90800000000000000
+      internalID: -7200211866362982801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_37
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 55
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad7d692a45eabe20800000000000000
+      internalID: 3367255778098249123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: samarqand_38
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 53
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5788eae9015414a10800000000000000
+      internalID: 1891869256156350581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      samarqand_0: -2358932940156473811
+      samarqand_1: 2044680046848756923
+      samarqand_10: -820152312932402551
+      samarqand_11: -8678128123377053334
+      samarqand_12: 4025304822839600014
+      samarqand_13: -8314980671827063096
+      samarqand_14: 4924866912919570743
+      samarqand_15: 8515786374039163895
+      samarqand_16: -5345759411647702346
+      samarqand_17: 2781990628989337037
+      samarqand_18: 6944579855973199123
+      samarqand_19: 2701034330892468393
+      samarqand_2: -2929207633778633789
+      samarqand_20: -2123198479296325013
+      samarqand_21: 4088682543503704655
+      samarqand_22: -2502053420093276099
+      samarqand_23: -1069699264133626139
+      samarqand_24: -4126108630689046636
+      samarqand_25: 8969762601290368978
+      samarqand_26: 8791904529651554183
+      samarqand_27: 2192476264536527971
+      samarqand_28: -2457884341092255201
+      samarqand_29: -7412033687899478238
+      samarqand_3: -4879555560021368790
+      samarqand_30: 6401343557905865695
+      samarqand_31: -4225354907016946783
+      samarqand_32: -8701470195404335005
+      samarqand_33: -7073684667013677762
+      samarqand_34: -3365778744157192755
+      samarqand_35: -6923998702160363144
+      samarqand_36: -7200211866362982801
+      samarqand_37: 3367255778098249123
+      samarqand_38: 1891869256156350581
+      samarqand_4: -3087666531486924002
+      samarqand_5: 7227960146927325844
+      samarqand_6: -1031072316751691787
+      samarqand_7: -3278953490081501324
+      samarqand_8: -4013630803410775056
+      samarqand_9: 8007723298992069918
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
